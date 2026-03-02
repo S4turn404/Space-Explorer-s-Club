@@ -1,0 +1,21 @@
+input[type = "text"] {
+    border: 2px solid pink;
+}
+
+ul>li {
+    color:#80adff
+}
+
+a:hover{
+    color:aqua;
+    border: 2px solid salmon;
+    cursor: pointer;
+}
+
+li:nth-child(1) {
+    color: lavender;
+}
+
+h1+p {
+    color:aquamarine
+}
